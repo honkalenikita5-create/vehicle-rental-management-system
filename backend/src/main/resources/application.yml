@@ -1,0 +1,32 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: pruvo-backend
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+  flyway:
+    locations: classpath:db/migration
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+pruvo:
+  cors-allowed-origins:
+    - ${APP_URL:http://localhost:3000}
+    - http://localhost:5173
+  session-cookie-name: driveease_session
+  session-secret: ${SESSION_SECRET:}
+  upload-dir: ${PRUVO_UPLOAD_DIR:./data/uploads}

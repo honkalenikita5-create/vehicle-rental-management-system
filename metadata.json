@@ -1,0 +1,6 @@
+{
+  "name": "DriveEase — Multi-Vehicle Self-Drive Rental Platform",
+  "description": "Full-stack self-drive vehicle rental management system with customer booking portal, simulated payment receipts, explainable AI vehicle recommendations, and role-protected admin operations dashboard.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
